@@ -61,7 +61,7 @@ WandMon makes it easier to monitor your production ML models and visualize data 
 
 ## Feedback and Contribution
 
-We would love to hear your feedback and are open to contributions. Please feel free to open an issue or send a pull request.
+We would love to hear your feedback and are open to contributions. Please feel free to open an issue. Only repository collaborators can open pull requests.
 
 ## Development
 
